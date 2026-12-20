@@ -1,0 +1,18 @@
+InspectAI - Model Evaluation
+
+Accuracy: 75.10%
+Loss: 0.4475
+Precision: 0.7091
+Recall: 0.9936
+F1 Score: 0.8276
+ROC AUC: 0.9602
+Missed Defects: 1
+
+               precision    recall  f1-score   support
+
+    Defective       0.71      0.99      0.83       157
+Non-Defective       0.98      0.38      0.55       104
+
+     accuracy                           0.75       261
+    macro avg       0.84      0.69      0.69       261
+ weighted avg       0.82      0.75      0.72       261

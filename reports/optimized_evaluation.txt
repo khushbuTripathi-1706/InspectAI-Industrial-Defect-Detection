@@ -1,0 +1,20 @@
+InspectAI - Optimized Evaluation
+
+Threshold: 0.29
+Original Accuracy: 75.10%
+Optimized Accuracy: 89.27%
+Balanced Accuracy: 90.27%
+Macro F1: 89.08%
+
+Confusion Matrix:
+[[134  23]
+ [  5  99]]
+
+               precision    recall  f1-score   support
+
+    Defective       0.96      0.85      0.91       157
+Non-Defective       0.81      0.95      0.88       104
+
+     accuracy                           0.89       261
+    macro avg       0.89      0.90      0.89       261
+ weighted avg       0.90      0.89      0.89       261
